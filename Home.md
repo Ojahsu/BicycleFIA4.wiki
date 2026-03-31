@@ -10,30 +10,30 @@ Dans ce TP, nous avons utilisé une Rasberie PI et Plusieur arduino. Afin de ren
 
 ## Aperçu: 
 
-Grâce à l'application Node-RED, il est possible de contrôler les sorties des LED et de recevoir les lectures des capteurs cardiaques, d'ECG et de pression en communiquant avec un broker MQTT. L’application Node-RED fonctionne sur PC et permet principalement la communication avec les adresses de broker MQTT.
+Grâce à l'application Node-RED, il est possible de contrôler les sorties des LED et de recevoir les lectures des capteurs cardiaques ............... en communiquant avec un broker MQTT. L’application Node-RED fonctionne sur PC et permet principalement la communication avec les adresses de broker MQTT.
 
 Ci-dessous, nous pouvons retrouver un schéma nous montrant le montage descriptif de ce projet :
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/ee02bdbb-6d6e-40dc-860e-0a163eade913" alt="Image centrée">
+  <img src="" alt="Image centrée">
 </p>
 
-* L’application Node-RED publie des messages (« red », « yellow » ou « green ») dans le sujet : 
+* L’application Node-RED publie des messages («..........») dans le sujet : 
 ```` html
-*mqtt_led = "homeTrainerCastres/Group1-B/led" 
+*mqtt_led = "homeTrainerCastres........." 
 ````
 Comme nous avons l'abonnement au topic suivant : 
 ````html
-mqtt_client.subscribe(mqtt_led);
+mqtt_client.subscribe(.............);
 ````
- Ainsi, il reçoit le message « red », « yellow » ou « green » pour allumer ou éteindre les LEDs concerné.
+ Ainsi, il reçoit le message ...................... pour ....................
 
-* L’SPO2-BPM et l'ECG-BPM publient les BPM/min sur deux topics distinct :
+* L’........... publient les données sur deux topics distinct :
 ````html
-*mqtt_heartbeat = "homeTrainerCastres/Group1-B/Heartbeat";
-*mqtt_ecg = "homeTrainerCastres/Group1-B/ECG"; // BPM
+*mqtt_heartbeat = "homeTrainerCastres.............";
+*mqtt_ecg = "homeTrainerCastres...................";
 ```` 
-L’application Node-RED est abonnée à ces sujets. Ainsi, il reçoit des relevés de BPM qui sont affichés sur un tableau et deux jaugeurs.
+L’application Node-RED est abonnée à ces sujets. Ainsi, il reçoit des relevés de ......... qui sont affichés sur un tableau et ..............
 
 ## Prérequis
 
@@ -52,27 +52,29 @@ Si vous aimez la domotique et souhaitez en savoir plus sur Node-RED, Raspberry P
 
 * Bouton x 1
 * Résistances x 3
-* leds x 3 
-* Breadboard
+* leds x ................ 
+* Breadboard x ................
 * Fils de démarrage
-* Carte arduino Uno
+* Carte arduino Uno x ...............
+* Raspberry Pi
+* ............
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/95106f74-9457-4285-b500-13f4884f8348" alt="Image centrée">
+  <img src="........" alt="Image centrée">
 </p>
 
-Nous avons fait le choix d'ajouter des leds pour un suivi des informations cardiaque plus simples, pédagogique et parlant. En effet, lorsque les battements de coeur par minutes sont inférieurs à 85, la led vert est allumé. Si le bpm est entre 85 et 120, la led jaune s'allume et si le bpm est supérieur à 120 bpm, la led rouge s'allume.
+Nous avons fait le choix d'ajouter des leds pour un suivi des informations de connection plus simples, pédagogique et parlant......................;
 Ci-dessous, nous pouvons voir les montages intermédiaires des branchements des leds/bouton sur l'arduino : 
 
 <div style="display: flex; gap: 10px;">
-  <img src="https://github.com/user-attachments/assets/558ed3d5-94ce-4c3a-ad08-146d26d8c707" alt="Image 1" width="420">
-  <img src="https://github.com/user-attachments/assets/0b288bc0-7de9-44a8-8881-a383ae6df3e3" alt="Image 2" width="460">
+  <img src=".............................." alt="Image 1" width="420">
+  <img src=".............................." alt="Image 2" width="460">
 </div>
 
 Le schéma regroupé de ces deux derniers est le suivant :
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/0051223d-bdcf-4279-8ab0-3f53d48f3d78" alt="Image centrée">
+  <img src=".................................;" alt="Image centrée">
 </p>
 
 ## Présentation du capteur de SPO2-BPM (Gravity Heart rate and Oximeter Sensor V1.0.0 DFROBOT)
@@ -105,12 +107,12 @@ Les correspondances sont les suivantes :
 
 [La documentation du capteur présenté ci-dessus](https://www.dfrobot.com/product-2529.html)
 
-## Présentation du capteur cardiaque (ECG-BPM)
+## Présentation du capteur Joy-it RFID-RC522 :
 
-Le capteur ECG transmet ses données captées en Hertz à l'Arduino. L'ECG nous permet plusieurs choses, principalement de tracer une courbe d'électrocardiogramme, mais nous pouvons extraire de ce dernier les bpm/min.
+Le capteur Joy-it RFID-RC522 permet la lecture des cartes et badges RFID à 13.56 MHz. Il transmet les UID (identifiant de la carte) à l'Arduino. Par la suite node red vérifie le fichier user.json de la rasberi PI afin de pouvoir accéder au jeu. Si l'utilisateur est inscrit et que personne ne joue, la led verte s'allume et le joueur peu lacer la parti. Si l'utilisateur n'est pas inscrit le node red demande une creation de compte afin de pouvoir jouer et la led rouge s'allume. Si un joueur est déjà entrain de jouer. L'accer est refuser à l'utilisateur, la led rouge s'allume.
 
 <p align="center">
-  <img src="https://www.dhm-online.com/4841737-large_default/sparkfun-single-lead-heart-rate-monitor-ad8232.jpg" alt="Image centrée">
+  <img src="..............................." alt="Image centrée">
 </p>
 
 ### Schéma
@@ -121,13 +123,22 @@ Les branchements nécessaires entre le composant et l'Arduino sont les suivants 
   <img src="https://github.com/user-attachments/assets/2651e635-887e-40f7-8b34-16f8dbff861c" alt="Image centrée">
 </p>
 
-* Board Label | Pin Function      | Arduino Connection
-* GND         | Ground            | GND
-* 3.3v        | 3.3v Power Supply | 3.3v
-* OUTPUT      | Output Signal     | A0
-* LO-         | Leads-off Detect -| 11
-* LO+         | Leads-off Detect +| 10
-* SDN         | Shutdown          | Not used
+<html><body>
+<!--StartFragment-->
+Pin du module | Pin arduino
+-- | --
+VCC | 3.3v
+RST | Pin D9
+GND | GND
+MISO | Pin D12
+MOSI | Pin D11
+SCK | Pin D13
+NSS | Pin D10
+IRQ | -
+
+<!--EndFragment-->
+</body>
+</html>
 
 Les branchements avec l'arduino :
 <div style="display: flex; gap: 10px;">
