@@ -5,7 +5,7 @@
 Dans ce TP, nous avons utilisé une Rasberie PI et Plusieur arduino. Afin de rendre ce projet plus intéractif et intéréssent, nous avant utilisé ................ A l'aide de Node-RED et de MQTT nous avons pu créer un dashboard qui nous permet de mieux visualiser les résultats obtenus de ces capteurs.
 
 <p align="center">
-  <img src=""https://github.com/user-attachments/assets/f511deac-2370-4986-8c0d-dad6b25acfdd" />
+  <img src="https://github.com/user-attachments/assets/d9ee92e4-f360-41a7-9c7d-17208d40a57d"/>
 </p>
 
 ## Aperçu: 
