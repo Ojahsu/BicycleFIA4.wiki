@@ -1,8 +1,16 @@
 # Home trainer
 
+## Introduction
+
+Dans ce wiki, nous allons explorer la mise en œuvre d'un système de home trainer. Ce projet combine plusieurs composants électroniques pour créer une solution complète avec un gestion d'accès avec feedback visuel et sonore, un jeu qui donne un objectif pour l'utilisateur, des capteurs de santé et d'autres équipements.
+
+Le système fonctionne de la manière suivante : lorsqu'un utilisateur présente sa carte RFID au lecteur, celui-ci identifie automatiquement la carte. Si la carte est reconnue et enregistrée dans le système, une LED verte s'allume pour confirmer l'accès autorisé, accompagnée d'un signal sonore du buzzer. Dans le cas contraire, une LED rouge s'illumine pour signaler un accès refusé, et le buzzer reste silencieux. Une fois la connexion initialisé, l'utilisateur peut monter sur le vélo et commencer à pédaler afin d'utiliser le système et de jouer.
+
+Nous avons également intégrons également un capteur de fréquence cardiaque qui permet de monitorer l'état physique de l'utilisateur en temps réel. Toutes ces informations sont centralisées et visualisées via une interface web développée avec Node-RED ainsi que sur l'interface du jeu directement, offrant ainsi le choix pour suivre ces informations, soir sue un tableau de bord interactif et facile à utiliser, soit sur l'interface du jeu.
+
 ## Contenue des composants génériques: introduction
 
-Dans ce TP, nous avons utilisé une Rasberie PI et Plusieur arduino. Afin de rendre ce projet plus intéractif et intéréssent, nous avant utilisé ................ A l'aide de Node-RED et de MQTT nous avons pu créer un dashboard qui nous permet de mieux visualiser les résultats obtenus de ces capteurs.
+Dans ce TP, nous avons utilisé une RaspberryPI et plusieurs arduino. Afin de rendre ce projet plus interactif et intéressent, nous avant utilisé des brocker MQTT privé que nous avons hébergé directement sur notre Raspberry. Notre objectif était de faire que toute notre installation soir le plus autonome possible. C'est pourquoi installer Node-RED et MQTT sur la RaspberryPI était incontournable. A l'aide de Node-RED et de MQTT nous avons pu créer un dashboard qui nous permet de mieux visualiser les résultats obtenus de ces capteurs.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/d9ee92e4-f360-41a7-9c7d-17208d40a57d"/>
@@ -10,7 +18,18 @@ Dans ce TP, nous avons utilisé une Rasberie PI et Plusieur arduino. Afin de ren
 
 ## Aperçu: 
 
-Grâce à l'application Node-RED, il est possible de contrôler les sorties des LED et de recevoir les lectures des capteurs cardiaques ............... en communiquant avec un broker MQTT. L’application Node-RED fonctionne sur PC et permet principalement la communication avec les adresses de broker MQTT.
+Grâce à l'application Node-RED, il est possible de contrôler les sorties des LED et de recevoir les lectures des capteurs cardiaques en communiquant avec un broker MQTT. Sur ce broker nous pouvons retrouver plusieurs topics.
+
+### Topics utilisés
+
+Le projet utilise **3 topics** distincts pour organiser la communication. Chaque topic a un rôle spécifique dans l'architecture du système :
+
+| Topic | Description | Type | Format des données | Fréquence d'envoi |
+|-------|-------------|------|-------------------|-------------------|
+| `homeTrainerCastres/Groupe1-C/RFID` | Transmet l'UID complet de la carte RFID scannée pour identification de l'utilisateur | Publisher | JSON : `{"uid": "04856715369885"}` | À chaque scan |
+| `homeTrainerCastres/Groupe1-C/TONE` | Commande le déclenchement du buzzer avec différentes tonalités possibles (succès, erreur) | Subscriber | JSON : `{"LOW"}` | Sur événement |
+| `homeTrainerCastres/Group1-B/Heartbeat` | Envoie la fréquence cardiaque mesurée en temps réel pour le monitoring de l'utilisateur | Publisher | JSON : `{"bpm": 75, "timestamp": 1234567890}` | Toutes les 2 secondes |
+| `CamLucieJoshua/direction` | Transmet l'UID complet de la carte RFID scannée pour identification de l'utilisateur | Publisher | JSON : `{"uid": "04856715369885"}` | Toutes les 200ms |
 
 Ci-dessous, nous pouvons retrouver un schéma nous montrant le montage descriptif de ce projet :
 
