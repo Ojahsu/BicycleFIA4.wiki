@@ -214,9 +214,9 @@ En effet, grâce aux lignes suivantes, nous pouvons récupérer un signal envoy�
 ...
 ````
 
-## Node-Red et c'est fonctionnalité
+## Node-Red et ses fonctionnalités
 
-### Les diverses transformation et filtres du signal
+### Les diverses transformations et filtres du signal
 
 Dans node-red, nous récupérons les données du capteur ......................... et du capteur SPO2-BPM. Grâce à ces données, nous pouvons faire différentes actions. 
 Afin de pouvoir exploiter les données et les comparer, nous avons fait le choix de "lisser" les résultats du capteur BPM. Pour cela, nous avons fait une moyenne des 5 dernières valeurs transmises que nous stockons dans un tableau. Au fur et à mesure du temps, la moyenne se met à jour en remplaçant la dernière valeur de la moyenne par la nouvelle valeur reçue. Le tableau se met alors à jour et la nouvelle moyenne est calculée. Cette moyenne est faite dans le node-RED que pour le capteur de pouls. La fonction dans node-RED est la suivante :
@@ -270,7 +270,7 @@ flow.set("arrayValues", arrayValues);
 
 </details>
 
-De plus, pour le capteur SPO2-BPM, nous avons fait le choix de filtrer les valeurs reçues. Quand les valeurs sont entre 50 et 1, nous ne les prenons pas. Quand la valeur est 0 ou -1 en fonction du capteur, cela signifie que le capteur ne capte rien. Dans, c'est cas la nous renvoyons 0.
+De plus, pour le capteur SPO2-BPM, nous avons fait le choix de filtrer les valeurs reçues. Quand les valeurs sont entre 50 et 1, nous ne les prenons pas. Quand la valeur est -1, cela signifie que le capteur ne capte rien, nous renvoyons donc 0.
 
 ````html
 if(msg.payload >= 50)
