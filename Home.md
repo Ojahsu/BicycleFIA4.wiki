@@ -34,25 +34,10 @@ Le projet utilise **3 topics** distincts pour organiser la communication. Chaque
 Ci-dessous, nous pouvons retrouver un schéma nous montrant le montage descriptif de ce projet :
 
 <p align="center">
-  <img src="" alt="Image centrée">
+<img width="946" height="492" alt="montageDescriptif" src="https://github.com/user-attachments/assets/860ec737-28bd-4ae9-9d09-2822d85f20eb" />
 </p>
 
-* L’application Node-RED publie des messages («..........») dans le sujet : 
-```` html
-*mqtt_led = "homeTrainerCastres........." 
-````
-Comme nous avons l'abonnement au topic suivant : 
-````html
-mqtt_client.subscribe(.............);
-````
- Ainsi, il reçoit le message ...................... pour ....................
-
-* L’........... publient les données sur deux topics distinct :
-````html
-*mqtt_heartbeat = "homeTrainerCastres.............";
-*mqtt_ecg = "homeTrainerCastres...................";
-```` 
-L’application Node-RED est abonnée à ces sujets. Ainsi, il reçoit des relevés de ......... qui sont affichés sur un tableau et ..............
+L’application Node-RED est abonnée à différents topic MQTT. Ainsi, il reçoit des relevés de la vitesse, de l'angle et des capteurs santé qui sont affichés sur un tableau, une jauge et l'application de jeu.
 
 ## Prérequis
 
