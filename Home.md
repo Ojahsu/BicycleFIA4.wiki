@@ -140,10 +140,6 @@ Les correspondances sont les suivantes :
 
 Le capteur Joy-it RFID-RC522 permet la lecture des cartes et badges RFID à 13.56 MHz. Il transmet les UID (identifiant de la carte) à l'Arduino. Par la suite, node red vérifie le fichier user.json de la raspberry PI afin de pouvoir accéder au jeu. Si l'utilisateur est inscrit et que personne ne joue, la led verte s'allume et le joueur peut lancer la partie. Si l'utilisateur n'est pas inscrit, le node red demande une création de compte afin de pouvoir jouer. Si un joueur est déjà entrain de jouer, l'accès est refusé à l'utilisateur, la led rouge s'allume.
 
-<p align="center">
-  <img src="..............................." alt="Image centrée">
-</p>
-
 ### Schéma
 
 Les branchements nécessaires entre le composant et l'Arduino sont les suivants : 
