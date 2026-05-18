@@ -1807,15 +1807,22 @@ Notre application Node-RED est prête.
 ```html
 http://Your_RPi_IP_address:1880/ui
 ```
-Dans la fenêtre qui s'ouvre, vous pouvez voir le message d'accueil qui vous demande de scanner le une carte grâce au capteur RFID
+Dans la fenêtre qui s'ouvre, vous pouvez voir le message d'accueil qui vous demande de scanner une carte grâce au capteur RFID.
+
+<p align="center">
 <img width="703" height="891" alt="Capture d&#39;écran 2026-04-25 101839" src="https://github.com/user-attachments/assets/8f529fcc-2064-4338-9d83-758d77376581" />
+</p>
 
-Puis une demande "d'inscription"
+Puis une demande d'inscription
 
+<p align="center">
 <img width="668" height="902" alt="Capture d&#39;écran 2026-04-25 102921" src="https://github.com/user-attachments/assets/8c44d3ac-45ce-4a08-882d-6f87e6034c4b" />
+<p align="center">
 
 Vous pouvez ensuite visualiser cette interface et commencer à pédaler : 
+<p align="center">
 <img width="660" height="756" alt="Capture d&#39;écran 2026-04-25 102949" src="https://github.com/user-attachments/assets/71c3a548-44a9-4d23-a4e9-bbb7d05034f7" />
+<p align="center">
 
 NB : Le wiki ayant été fait à postériori, certaines fonctionnalités ne sont pas accéssibles sans l'interconnexion de tout l'environnement (Home trainer + BeFree + Raspberry + node-red + cartes Arduino)
 
