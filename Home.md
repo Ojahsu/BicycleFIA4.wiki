@@ -3,7 +3,10 @@
 ## Introduction
 
 ### Vers l'infini et l'au delà 
-<img alt="IMG_20260403_140231" src="https://github.com/user-attachments/assets/638bf712-aed0-4844-ae4c-c0268705779e" />
+<p align="center">
+<img width="40%" alt="IMG_20260403_140231" src="https://github.com/user-attachments/assets/638bf712-aed0-4844-ae4c-c0268705779e" />
+<img width="40%" alt="IMG_20260403_145020" src="https://github.com/user-attachments/assets/204380cc-3f7d-477e-87b7-87a2177e1620" />
+</p>
 
 Dans ce wiki, nous allons explorer la mise en œuvre d'un système de home trainer. Ce projet combine plusieurs composants électroniques pour créer une solution complète avec un gestion d'accès avec feedback visuel et sonore, un jeu qui donne un objectif pour l'utilisateur, des capteurs de santé et d'autres équipements.
 
@@ -12,11 +15,8 @@ Le système fonctionne de la manière suivante : lorsqu'un utilisateur présente
 Nous avons également intégré un capteur de fréquence cardiaque qui permet de monitorer l'état physique de l'utilisateur en temps réel. Toutes ces informations sont centralisées et visualisées via une interface web développée avec Node-RED ainsi que sur l'interface du jeu directement, offrant ainsi le choix pour suivre ces informations, soir sur un tableau de bord interactif et facile à utiliser, soit sur l'interface du jeu.
 La vitesse, elle, est calculée par le home-trainer et transmise via l'application associée : BeFree
 
-### Un exemple d'utilisation
-<img alt="IMG_20260403_145020" src="https://github.com/user-attachments/assets/204380cc-3f7d-477e-87b7-87a2177e1620" />
-
 ### Le home-trainer
-<img alt="IMG_20260402_104454" src="https://github.com/user-attachments/assets/14d05064-d4a8-4038-8f31-70020bb645d8" />
+<img width="40%" alt="IMG_20260402_104454" src="https://github.com/user-attachments/assets/14d05064-d4a8-4038-8f31-70020bb645d8" />
 
 ## Powerpoint de présentation
 
@@ -74,7 +74,7 @@ Le projet utilise **3 topics** distincts pour organiser la communication. Chaque
 Ci-dessous, nous pouvons retrouver un schéma nous montrant le montage descriptif de ce projet :
 
 <p align="center">
-<img width="946" height="492" alt="montageDescriptif" src="https://github.com/user-attachments/assets/860ec737-28bd-4ae9-9d09-2822d85f20eb" />
+<img width="40%" alt="montageDescriptif" src="https://github.com/user-attachments/assets/860ec737-28bd-4ae9-9d09-2822d85f20eb" />
 </p>
 
 L’application Node-RED est abonnée à différents topic MQTT. Ainsi, il reçoit des relevés de la vitesse, de l'angle et des capteurs santé qui sont affichés sur un tableau, une jauge et l'application de jeu.
@@ -104,11 +104,11 @@ Si vous aimez la domotique et souhaitez en savoir plus sur Node-RED, Raspberry P
 
 
 <p align="center">
-<img alt="IMG_20260402_114436" src="https://github.com/user-attachments/assets/9ea25303-c635-4b4d-81f3-7c812f207b73" />
+<img width="40%" alt="IMG_20260402_114436" src="https://github.com/user-attachments/assets/9ea25303-c635-4b4d-81f3-7c812f207b73" />
 </p>
 
 <p align="center">
-<img alt="IMG_20260402_110654" src="https://github.com/user-attachments/assets/0a07e6de-7681-428b-be32-7c1658b2328f" />
+<img width="40%" alt="IMG_20260402_110654" src="https://github.com/user-attachments/assets/0a07e6de-7681-428b-be32-7c1658b2328f" />
 </p>
 
 
@@ -120,14 +120,14 @@ Ce capteur nous fournit une donnée sur la SPO2, c'est-à-dire la saturation du 
 Le composant sans les branchements est le suivant :
 
 <p align="center">
-  <img src="https://www.podconsultsbutik.dk/cache/3/4/5/0/6/6/6/gravity-max30102-ppg-heart-rate-and-oximeter-sensor-i2cuart-fit-500x500x75.webp" alt="Image centrée">
+  <img width="40%" src="https://www.podconsultsbutik.dk/cache/3/4/5/0/6/6/6/gravity-max30102-ppg-heart-rate-and-oximeter-sensor-i2cuart-fit-500x500x75.webp" alt="Image centrée">
 </p>
 
 ### Schéma
 
 Les branchements nécessaires entre le composant et l'Arduino sont les suivants : 
 <p align="center">
-  <img src="https://dfimg.dfrobot.com/enshop/image/data/SEN0518/Connection-Diagram-w-Arduino_0x0.png.webp" alt="Image centrée">
+  <img width="40%" src="https://dfimg.dfrobot.com/enshop/image/data/SEN0518/Connection-Diagram-w-Arduino_0x0.png.webp" alt="Image centrée">
 </p>
 
 Les correspondances sont les suivantes :
@@ -140,7 +140,7 @@ Les correspondances sont les suivantes :
 | VCC | 5V
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/7c37ff15-ebe7-4b77-8540-8479379d56d1" alt="Image centrée">
+  <img width="40%" src="https://github.com/user-attachments/assets/7c37ff15-ebe7-4b77-8540-8479379d56d1" alt="Image centrée">
 </p>
 
 [La documentation du capteur présenté ci-dessus](https://www.dfrobot.com/product-2529.html)
@@ -155,7 +155,7 @@ Le buzzer permet lui de faire du bruit et de jouer de la musique. Il est utilis�
 Les branchements nécessaires entre le composant et l'Arduino sont les suivants : 
 
 <p align="center">
-<img alt="image" src="https://github.com/user-attachments/assets/e33a1af7-31ed-44de-94ce-f88e233918a4" />
+<img width="40%" alt="image" src="https://github.com/user-attachments/assets/e33a1af7-31ed-44de-94ce-f88e233918a4" />
 </p>
 
 
@@ -285,7 +285,7 @@ if (msg.payload == -1){
 Il a été mis en place un bouton dans le circuit électrique qui permet d'envoyer un signal à node-RED. Ce dernier sert à envoyer la réinitialisation du guidon.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/9050591f-8d37-41e0-b225-d9c0d05c62d9" alt="Image centrée">
+  <img width="40%" src="https://github.com/user-attachments/assets/9050591f-8d37-41e0-b225-d9c0d05c62d9" alt="Image centrée">
 </p>
 
 ### Import de notre node-RED
@@ -1792,24 +1792,25 @@ Ensuite, nous avons importé le flux Node-RED fourni.
 
 Dans la fenêtre Node-RED, en haut à droite, nous sélectionons le menu, puis allons dans Importer > presse-papiers.
 
-<img width="523" height="291" alt="image" src="https://github.com/user-attachments/assets/24d7d0ab-5032-4442-a20b-9f5955b345d9" />
-
+<p align="center">
+<img width="40%" alt="image" src="https://github.com/user-attachments/assets/24d7d0ab-5032-4442-a20b-9f5955b345d9" />
+</p>
 Nous collons le code fourni et cliquons sur Importer.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/9203fa06-8302-4a43-8ab1-414e1ba99906" alt="Image centrée">
+  <img width="40%" src="https://github.com/user-attachments/assets/9203fa06-8302-4a43-8ab1-414e1ba99906" alt="Image centrée">
 </p>
 
 Les nœuds suivants se chargent :
 
 <p align="center">
-<img alt="Capture d&#39;écran 2026-04-25 100454" src="https://github.com/user-attachments/assets/a922df8f-9af1-48a0-b5e4-704ebe2485fb" />
-<img alt="Capture d&#39;écran 2026-04-25 100610" src="https://github.com/user-attachments/assets/7033197d-8d4c-4c0c-8af2-4d1470bd6e20" />
+<img width="40%" alt="Capture d&#39;écran 2026-04-25 100454" src="https://github.com/user-attachments/assets/a922df8f-9af1-48a0-b5e4-704ebe2485fb" />
+<img width="40%" alt="Capture d&#39;écran 2026-04-25 100610" src="https://github.com/user-attachments/assets/7033197d-8d4c-4c0c-8af2-4d1470bd6e20" />
 </p>
 
 Après avoir effectué des modifications, nous cliquons sur le bouton Déployer pour enregistrer toutes les modifications.
 
-<img alt="image" src="https://github.com/user-attachments/assets/1ec76040-f5c7-4abe-b44f-3e49f9865466" />
+<img width="40%" alt="image" src="https://github.com/user-attachments/assets/1ec76040-f5c7-4abe-b44f-3e49f9865466" />
 
 Notre application Node-RED est prête. 
 
@@ -1819,26 +1820,26 @@ http://Your_RPi_IP_address:1880/ui
 Dans la fenêtre qui s'ouvre, vous pouvez voir le message d'accueil qui vous demande de scanner une carte grâce au capteur RFID.
 
 <p align="center">
-<img width="703" height="891" alt="Capture d&#39;écran 2026-04-25 101839" src="https://github.com/user-attachments/assets/8f529fcc-2064-4338-9d83-758d77376581" />
+<img width="40%" alt="Capture d&#39;écran 2026-04-25 101839" src="https://github.com/user-attachments/assets/8f529fcc-2064-4338-9d83-758d77376581" />
 </p>
 
 Puis une demande d'inscription
 
 <p align="center">
-<img width="668" height="902" alt="Capture d&#39;écran 2026-04-25 102921" src="https://github.com/user-attachments/assets/8c44d3ac-45ce-4a08-882d-6f87e6034c4b" />
+<img width="40%" alt="Capture d&#39;écran 2026-04-25 102921" src="https://github.com/user-attachments/assets/8c44d3ac-45ce-4a08-882d-6f87e6034c4b" />
 <p align="center">
 
 Vous pouvez ensuite visualiser cette interface et commencer à pédaler : 
 <p align="center">
-<img width="660" height="756" alt="Capture d&#39;écran 2026-04-25 102949" src="https://github.com/user-attachments/assets/71c3a548-44a9-4d23-a4e9-bbb7d05034f7" />
-<p align="center">
+<img width="40%" alt="Capture d&#39;écran 2026-04-25 102949" src="https://github.com/user-attachments/assets/71c3a548-44a9-4d23-a4e9-bbb7d05034f7" />
+<p />
 
 NB : Le wiki ayant été fait à postériori, certaines fonctionnalités ne sont pas accéssibles sans l'interconnexion de tout l'environnement (Home trainer + BeFree + Raspberry + node-red + cartes Arduino)
 
 Voici un exemple d'une ancienne interface AVEC le graphique : 
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/a55258f2-800a-49ac-9037-e46a72ef2831" alt="Image centrée">
+  <img width="40%" src="https://github.com/user-attachments/assets/a55258f2-800a-49ac-9037-e46a72ef2831" alt="Image centrée">
 </p>
 
 ## Explication de portion de code
