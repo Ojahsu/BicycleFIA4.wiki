@@ -183,24 +183,20 @@ mqtt_client.subscribe(mqtt_heartbeat);
 Grâce à la ligne suivante, le message est envoyé a node-red qui permets à son tour d'envoyer un signal.
 
 ````html
-...
 
     mqtt_client.publish(mqtt_heartbeat, message.c_str());
 
-...
 ````
 
 En effet, grâce aux lignes suivantes, nous pouvons récupérer un signal envoyé sur un sujet.
 
 ````html
-...
     MAX30102.getHeartbeatSPO2();
     String message;
     Serial.print("heart rate is : ");
     Serial.print(MAX30102._sHeartbeatSPO2.Heartbeat);
     Serial.println("Times/min");
     message = String(MAX30102._sHeartbeatSPO2.Heartbeat);
-...
 ````
 
 ## Node-Red et ses fonctionnalités
