@@ -18,7 +18,7 @@ Nous avons également intégré un capteur de fréquence cardiaque qui permet de
 [https://youtube.com/shorts/Q20kaS90UBo?feature=share](https://youtube.com/shorts/Q20kaS90UBo?feature=share)
 
 2. Vidéo avec connexion
-[https://youtube.com/shorts/Q20kaS90UBo?feature=share](https://youtube.com/shorts/Q20kaS90UBo?feature=share)
+[https://www.youtube.com/shorts/6PXw_ldNhm0](https://www.youtube.com/shorts/6PXw_ldNhm0)
 ## Installation du système : procédure 
 
 Il vous faut : 
