@@ -166,20 +166,6 @@ Les branchements avec l'arduino :
 
 [La documentation du capteur présenté ci-dessus](https://joy-it.net/en/products/sbc-rfid-rc522)
 
-## Les branchements des composants de santé
-
-<div style="display: flex; gap: 10px;">
-  <img src="................................." alt="Image 1" width="500">
-  <img src="................................." alt="Image 2" width="320">
-</div>
-
-## Schéma récapitulatif
-
-<div style="display: flex; gap: 10px;">
-  <img src="..........................." alt="Image 1" width="390">
-  <img src="..........................." alt="Image 2" width="485">
-</div>
-
 ## MQTT
 
 ### Abonnement aux sujets MQTT
