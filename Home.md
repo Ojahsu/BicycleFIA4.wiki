@@ -88,30 +88,23 @@ Si vous aimez la domotique et souhaitez en savoir plus sur Node-RED, Raspberry P
 
 * Bouton x 1
 * Résistances x 3
-* leds x ................ 
-* Breadboard x ................
+* Leds x 5
+* Breadboard x 2
 * Fils de démarrage
-* Carte arduino Uno x ...............
+* Carte arduino Uno x 2
 * Raspberry Pi
-* ............
+
 
 <p align="center">
-  <img src="........" alt="Image centrée">
+<img width="4608" height="3456" alt="IMG_20260402_114436" src="https://github.com/user-attachments/assets/9ea25303-c635-4b4d-81f3-7c812f207b73" />
 </p>
+
+<p align="center">
+<img width="4608" height="3456" alt="IMG_20260402_110654" src="https://github.com/user-attachments/assets/0a07e6de-7681-428b-be32-7c1658b2328f" />
+</p>
+
 
 Nous avons fait le choix d'ajouter des leds pour un suivi des informations de connexion plus simples, pédagogique et parlant.
-Ci-dessous, nous pouvons voir les montages intermédiaires des branchements des leds/bouton sur l'arduino : 
-
-<div style="display: flex; gap: 10px;">
-  <img src=".............................." alt="Image 1" width="420">
-  <img src=".............................." alt="Image 2" width="460">
-</div>
-
-Le schéma regroupé de ces deux derniers est le suivant :
-
-<p align="center">
-  <img src=".................................;" alt="Image centrée">
-</p>
 
 ## Présentation du capteur de SPO2-BPM (Gravity Heart rate and Oximeter Sensor V1.0.0 DFROBOT)
 
