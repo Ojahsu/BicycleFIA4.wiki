@@ -6,14 +6,17 @@ Dans ce wiki, nous allons explorer la mise en œuvre d'un système de home train
 
 Le système fonctionne de la manière suivante : lorsqu'un utilisateur présente sa carte RFID au lecteur, celui-ci identifie automatiquement la carte. Si la carte est reconnue et enregistrée dans le système, une LED verte s'allume pour confirmer l'accès autorisé, accompagnée d'un signal sonore du buzzer. Dans le cas contraire, une LED rouge s'illumine pour signaler un accès refusé, et le buzzer reste silencieux. Une fois la connexion initialisé, l'utilisateur peut monter sur le vélo et commencer à pédaler afin d'utiliser le système et de jouer.
 
-Nous avons également intégrons également un capteur de fréquence cardiaque qui permet de monitorer l'état physique de l'utilisateur en temps réel. Toutes ces informations sont centralisées et visualisées via une interface web développée avec Node-RED ainsi que sur l'interface du jeu directement, offrant ainsi le choix pour suivre ces informations, soir sue un tableau de bord interactif et facile à utiliser, soit sur l'interface du jeu.
+Nous avons également intégré un capteur de fréquence cardiaque qui permet de monitorer l'état physique de l'utilisateur en temps réel. Toutes ces informations sont centralisées et visualisées via une interface web développée avec Node-RED ainsi que sur l'interface du jeu directement, offrant ainsi le choix pour suivre ces informations, soir sur un tableau de bord interactif et facile à utiliser, soit sur l'interface du jeu.
 
 ## Powerpoint de présentation
 
 [https://canva.link/hldbonxsc4ukmqm](https://canva.link/hldbonxsc4ukmqm)
 
 ## Vidéo de présentation du système
+1. Vidéo d'utilisation classique 
 
+
+2. Vidéo avec connexion
 ## Installation du système : procédure 
 
 Il vous faut : 
@@ -21,18 +24,18 @@ Il vous faut :
 * Un vélo 
 * Deux PC (NODE-RED + BEFREE vs JEU)
 * Deux Arduinos (RFID vs SPO2)
-* Un raspery PI
+* Un Raspberry PI
 
 Une fois que tout est paramétré : 
-1. Lancez le Raspery PI qui héberge l'application NODE-RED.
-2. Branchez le home-trainer, et connectez vous-y en blueteooth via l'application BEFREE sur un PC. 
+1. Lancez le Raspberry PI qui héberge l'application NODE-RED.
+2. Branchez le home-trainer, et connectez vous-y en bluetooth via l'application BEFREE sur un PC. 
 3. Sur ce même PC, connectez vous au Dashboard 2.0 afin d'avoir l'interface de connexion NODE-RED
 4. Sur le second PC, affichez le jeu vidéal et branchez l'arduino avec le capteur RFID.
 5. Mettez le second Arduino sur le vélo (celui avec le SPO2) et branchez-le sur une prise secteur. 
 
 * Si tout fonctionne, et que les connexions entre les différentes applications se font, une led verte sur l'arduino RFID devrait s'allumer.
 
-Une fois la mise en place faite, vous pouvez scanner n'importe quel carte ou puce RFID, vous inscrire sur l'application et commencer à pédaler.
+Une fois la mise en place faite, vous pouvez scanner n'importe quelle carte ou puce RFID, vous inscrire sur l'application et commencer à pédaler.
 
 
 ## Contenu des composants génériques
@@ -1853,7 +1856,7 @@ Puis une demande "d'inscription"
 Vous pouvez ensuite visualiser cette interface et commencer à pédaler : 
 <img width="660" height="756" alt="Capture d&#39;écran 2026-04-25 102949" src="https://github.com/user-attachments/assets/71c3a548-44a9-4d23-a4e9-bbb7d05034f7" />
 
-NB : Le wiki ayant été fait à postériori, certaines fonctionnalités ne sont pas accéssibles sans l'interconnexion de tout l'environnement (Home trainer + BeFree + raspery + node-red + cartes Arduino)
+NB : Le wiki ayant été fait à postériori, certaines fonctionnalités ne sont pas accéssibles sans l'interconnexion de tout l'environnement (Home trainer + BeFree + Raspberry + node-red + cartes Arduino)
 
 Voici un exemple d'une ancienne interface AVEC le graphique : 
 
