@@ -124,16 +124,11 @@ Les branchements nécessaires entre le composant et l'Arduino sont les suivants 
 
 Les correspondances sont les suivantes :
 
-Pin du module | Pin arduino
-***
-D/T | SDA
-***
-C/R | SCL
-***
-GRD | GND
-***
-VCC | 5V
-***
+| Pin du module | Pin arduino |
+| ------------- | ----------- |D/T | SDA
+| C/R | SCL
+| GRD | GND
+| VCC | 5V
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/7c37ff15-ebe7-4b77-8540-8479379d56d1" alt="Image centrée">
@@ -155,24 +150,16 @@ Les branchements nécessaires entre le composant et l'Arduino sont les suivants 
 </p>
 
 
-Pin du module | Pin arduino
-***
-VCC | 3.3v
-***
-RST | Pin D9
-***
-GND | GND
-***
-MISO | Pin D12
-***
-MOSI | Pin D11
-***
-SCK | Pin D13
-***
-NSS | Pin D10
-***
-IRQ | -
-***
+| Pin du module | Pin arduino |
+| ------------- | ----------- |
+| VCC           | 3.3v |
+|RST | Pin D9
+|GND | GND
+|MISO | Pin D12
+|MOSI | Pin D11
+|SCK | Pin D13
+|NSS | Pin D10 |
+|IRQ | - |
 
 [La documentation du capteur présenté ci-dessus](https://joy-it.net/en/products/sbc-rfid-rc522)
 
