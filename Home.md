@@ -23,13 +23,14 @@ Il vous faut :
 * Deux Arduinos (RFID vs SPO2)
 * Un raspery PI
 
-Une fois que tout est paramétré, 
-Lancez le Raspery PI qui héberge l'application NODE-RED.
-Branchez le home-trainer, et connectez vous-y en blueteooth via l'application BEFREE sur un PC. 
-Sur ce même PC, connectez vous au Dashboard 2.0 afin d'avoir l'interface de connexion NODE-RED
-Sur le second PC, affichez le jeu vidéal et branchez l'arduino avec le capteur RFID.
-Mettez l'autre Arduino sur le vélo (celui avec le SPO2) et branchez-le sur une prise secteur. 
+Une fois que tout est paramétré : 
+1. Lancez le Raspery PI qui héberge l'application NODE-RED.
+2. Branchez le home-trainer, et connectez vous-y en blueteooth via l'application BEFREE sur un PC. 
+3. Sur ce même PC, connectez vous au Dashboard 2.0 afin d'avoir l'interface de connexion NODE-RED
+4. Sur le second PC, affichez le jeu vidéal et branchez l'arduino avec le capteur RFID.
+5. Mettez le second Arduino sur le vélo (celui avec le SPO2) et branchez-le sur une prise secteur. 
 
+* Si tout fonctionne, et que les connexions entre les différentes applications se font, une led verte sur l'arduino du vélo devrait s'allumer.
 Une fois la mise en place faite, vous pouvez scanner n'importe quel carte ou puce RFID, vous inscrire sur l'application et commencer à pédaler.
 
 
