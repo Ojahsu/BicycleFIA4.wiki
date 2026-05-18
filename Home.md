@@ -1885,10 +1885,20 @@ void mqttCallback(char *topic, byte *payload, unsigned int length)
 </code>
 </pre>
 
-</details>
+</details></code>
 
 .....................
 
+
+## Ouverture
+
+Pour les évolutions à venir, nous avons pensé à faire plusieurs jeux afin de pouvoir sélectionner un jeu en particulier. Ensuite, nous aimerions rajouter un test à l'épreuve afin d'adapter les statistiques et les messages en fonction des profils, et, avoir des messages d'attention pour les personnes asthmatiques.
+Enfin, nous avons pensé à investir dans des meilleurs composants et du matériel de meilleur qualité.
+
+
+## Critiques
+
+Les capteurs ne nous délivraient pas des données très cohérentes. De plus, une meilleure organisation pour la réalisation du rapport final...
 
 
 
