@@ -8,13 +8,13 @@ Le système fonctionne de la manière suivante : lorsqu'un utilisateur présente
 
 Nous avons également intégrons également un capteur de fréquence cardiaque qui permet de monitorer l'état physique de l'utilisateur en temps réel. Toutes ces informations sont centralisées et visualisées via une interface web développée avec Node-RED ainsi que sur l'interface du jeu directement, offrant ainsi le choix pour suivre ces informations, soir sue un tableau de bord interactif et facile à utiliser, soit sur l'interface du jeu.
 
-##Powerpoint de présentation
+## Powerpoint de présentation
 
 [https://canva.link/hldbonxsc4ukmqm](https://canva.link/hldbonxsc4ukmqm)
 
-##Vidéo de présentation du système
+## Vidéo de présentation du système
 
-##Installation du système : procédure 
+## Installation du système : procédure 
 
 ## Contenu des composants génériques
 
