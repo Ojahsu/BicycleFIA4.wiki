@@ -146,7 +146,7 @@ Le buzzer permet lui de faire du bruit et de jouer de la musique. Il est utilis√
 Les branchements n√©cessaires entre le composant et l'Arduino sont les suivants : 
 
 <p align="center">
-<img width="1976" height="1471" alt="image" src="https://github.com/user-attachments/assets/e33a1af7-31ed-44de-94ce-f88e233918a4" />
+<img alt="image" src="https://github.com/user-attachments/assets/e33a1af7-31ed-44de-94ce-f88e233918a4" />
 </p>
 
 Pin du module | Pin arduino
