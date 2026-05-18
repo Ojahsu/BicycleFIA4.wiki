@@ -96,11 +96,11 @@ Si vous aimez la domotique et souhaitez en savoir plus sur Node-RED, Raspberry P
 
 
 <p align="center">
-<img width="4608" height="3456" alt="IMG_20260402_114436" src="https://github.com/user-attachments/assets/9ea25303-c635-4b4d-81f3-7c812f207b73" />
+<img alt="IMG_20260402_114436" src="https://github.com/user-attachments/assets/9ea25303-c635-4b4d-81f3-7c812f207b73" />
 </p>
 
 <p align="center">
-<img width="4608" height="3456" alt="IMG_20260402_110654" src="https://github.com/user-attachments/assets/0a07e6de-7681-428b-be32-7c1658b2328f" />
+<img alt="IMG_20260402_110654" src="https://github.com/user-attachments/assets/0a07e6de-7681-428b-be32-7c1658b2328f" />
 </p>
 
 
