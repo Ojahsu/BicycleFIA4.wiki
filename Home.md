@@ -7,6 +7,7 @@ Dans ce wiki, nous allons explorer la mise en œuvre d'un système de home train
 Le système fonctionne de la manière suivante : lorsqu'un utilisateur présente sa carte RFID au lecteur, celui-ci identifie automatiquement la carte. Si la carte est reconnue et enregistrée dans le système, une LED verte s'allume pour confirmer l'accès autorisé, accompagnée d'un signal sonore du buzzer. Dans le cas contraire, une LED rouge s'illumine pour signaler un accès refusé, et le buzzer reste silencieux. Une fois la connexion initialisé, l'utilisateur peut monter sur le vélo et commencer à pédaler afin d'utiliser le système et de jouer.
 
 Nous avons également intégré un capteur de fréquence cardiaque qui permet de monitorer l'état physique de l'utilisateur en temps réel. Toutes ces informations sont centralisées et visualisées via une interface web développée avec Node-RED ainsi que sur l'interface du jeu directement, offrant ainsi le choix pour suivre ces informations, soir sur un tableau de bord interactif et facile à utiliser, soit sur l'interface du jeu.
+La vitesse, elle, est calculée par le home-trainer et transmise via l'application associée : BeFree
 
 ## Powerpoint de présentation
 
