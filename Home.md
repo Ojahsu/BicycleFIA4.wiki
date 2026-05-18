@@ -99,7 +99,7 @@ Si vous aimez la domotique et souhaitez en savoir plus sur Node-RED, Raspberry P
   <img src="........" alt="Image centrée">
 </p>
 
-Nous avons fait le choix d'ajouter des leds pour un suivi des informations de connection plus simples, pédagogique et parlant......................;
+Nous avons fait le choix d'ajouter des leds pour un suivi des informations de connexion plus simples, pédagogique et parlant.
 Ci-dessous, nous pouvons voir les montages intermédiaires des branchements des leds/bouton sur l'arduino : 
 
 <div style="display: flex; gap: 10px;">
@@ -145,7 +145,7 @@ Les correspondances sont les suivantes :
 
 ## Présentation du capteur Joy-it RFID-RC522 :
 
-Le capteur Joy-it RFID-RC522 permet la lecture des cartes et badges RFID à 13.56 MHz. Il transmet les UID (identifiant de la carte) à l'Arduino. Par la suite node red vérifie le fichier user.json de la rasberi PI afin de pouvoir accéder au jeu. Si l'utilisateur est inscrit et que personne ne joue, la led verte s'allume et le joueur peu lacer la parti. Si l'utilisateur n'est pas inscrit le node red demande une creation de compte afin de pouvoir jouer et la led rouge s'allume. Si un joueur est déjà entrain de jouer. L'accer est refuser à l'utilisateur, la led rouge s'allume.
+Le capteur Joy-it RFID-RC522 permet la lecture des cartes et badges RFID à 13.56 MHz. Il transmet les UID (identifiant de la carte) à l'Arduino. Par la suite, node red vérifie le fichier user.json de la raspberry PI afin de pouvoir accéder au jeu. Si l'utilisateur est inscrit et que personne ne joue, la led verte s'allume et le joueur peut lancer la partie. Si l'utilisateur n'est pas inscrit, le node red demande une création de compte afin de pouvoir jouer. Si un joueur est déjà entrain de jouer, l'accès est refusé à l'utilisateur, la led rouge s'allume.
 
 <p align="center">
   <img src="..............................." alt="Image centrée">
