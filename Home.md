@@ -273,19 +273,6 @@ if (msg.payload == -1){
 }
 
 ````
-....................... Autre fonction du node-red
-
-Sur le dashboard nous obtenons l'affichage suivant : 
-
-<p align="center">
-  <img src="................" alt="Image centrée">
-</p>
-
-Autre affichage
-
-<p align="center">
-  <img src="..........." alt="Image centrée">
-</p>
 
 Il a été mis en place un bouton dans le circuit électrique qui permet d'envoyer un signal à node-RED. Ce dernier sert à envoyer la réinitialisation du guidon.
 
