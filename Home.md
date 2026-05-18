@@ -124,11 +124,18 @@ Les branchements nécessaires entre le composant et l'Arduino sont les suivants 
 
 Les correspondances sont les suivantes :
 
-* Board Label | Arduino Connection
-* D/T         | SDA
-* C/R         | SCL
-* GRD         | GND
-* VCC         | 5V
+<html>
+<body>
+<!--StartFragment-->
+Pin du module | Pin arduino
+-- | -- 
+D/T | SDA
+C/R | SCL
+GRD | GND
+VCC | 5V
+<!--EndFragment-->
+</body>
+</html>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/7c37ff15-ebe7-4b77-8540-8479379d56d1" alt="Image centrée">
@@ -149,7 +156,11 @@ Les branchements nécessaires entre le composant et l'Arduino sont les suivants 
 <img alt="image" src="https://github.com/user-attachments/assets/e33a1af7-31ed-44de-94ce-f88e233918a4" />
 </p>
 
+<html>
+<body>
+<!--StartFragment-->
 Pin du module | Pin arduino
+-- | -- 
 VCC | 3.3v
 RST | Pin D9
 GND | GND
@@ -158,6 +169,10 @@ MOSI | Pin D11
 SCK | Pin D13
 NSS | Pin D10
 IRQ | -
+
+<!--EndFragment-->
+</body>
+</html>
 
 Les branchements avec l'arduino :
 <div style="display: flex; gap: 10px;">
