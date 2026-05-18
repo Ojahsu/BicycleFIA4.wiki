@@ -1812,8 +1812,9 @@ Les nœuds suivants se chargent :
 
 Après avoir effectué des modifications, nous cliquons sur le bouton Déployer pour enregistrer toutes les modifications.
 
+<p align="center">
 <img width="40%" alt="image" src="https://github.com/user-attachments/assets/1ec76040-f5c7-4abe-b44f-3e49f9865466" />
-
+</p>
 Notre application Node-RED est prête. 
 
 ```html
