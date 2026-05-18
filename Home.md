@@ -30,7 +30,8 @@ Une fois que tout est paramétré :
 4. Sur le second PC, affichez le jeu vidéal et branchez l'arduino avec le capteur RFID.
 5. Mettez le second Arduino sur le vélo (celui avec le SPO2) et branchez-le sur une prise secteur. 
 
-* Si tout fonctionne, et que les connexions entre les différentes applications se font, une led verte sur l'arduino du vélo devrait s'allumer.
+* Si tout fonctionne, et que les connexions entre les différentes applications se font, une led verte sur l'arduino RFID devrait s'allumer.
+
 Une fois la mise en place faite, vous pouvez scanner n'importe quel carte ou puce RFID, vous inscrire sur l'application et commencer à pédaler.
 
 
