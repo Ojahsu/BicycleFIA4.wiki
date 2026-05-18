@@ -174,6 +174,20 @@ Les branchements nécessaires entre le composant et l'Arduino sont les suivants 
 
 [La documentation du capteur présenté ci-dessus](https://joy-it.net/en/products/sbc-rfid-rc522)
 
+## Module MPU6050
+
+Le MPU6050 est un capteur de mouvement que l'on retrouve fréquemment dans les projets Arduino. Il embarque à la fois un accéléromètre et un gyroscope, chacun sur 3 axes, ce qui lui permet de mesurer aussi bien les déplacements linéaires que les rotations dans l'espace. L'accéléromètre détecte les forces appliquées sur le capteur (comme la gravité), tandis que le gyroscope mesure la vitesse de rotation autour de chaque axe. Il dispose également d'un capteur de température intégré. Dans notre cas, nous avons utilisé ce capteur pour détecter les changements d'orientation du guidon de notre home trainer et les retranscrire dans le jeu.
+
+Pour le brancher à un Arduino Uno, seulement 4 fils sont nécessaires car le module communique via le protocole I2C, un protocole série qui permet de faire dialoguer plusieurs composants avec seulement deux fils de données. On connecte le VCC au 5V de l'Arduino, le GND au GND, la broche SCL à la broche A5 et la broche SDA à la broche A4. Côté logiciel, il suffit d'installer la bibliothèque `Adafruit MPU6050` depuis le gestionnaire de bibliothèques de l'IDE Arduino.
+
+| MPU6050 | Arduino Uno |
+|---------|-------------|
+| VCC     | 5V          |
+| GND     | GND         |
+| SCL     | A5          |
+| SDA     | A4          |
+
+
 ## MQTT
 
 ### Abonnement aux sujets MQTT
@@ -1848,6 +1862,14 @@ Voici un exemple d'une ancienne interface AVEC le graphique :
 
 ## Explication de portion de code
 
+### Fonctionnement global du programme
+
+Le programme tourne sur un ESP32 et a pour rôle de collecter les données de deux capteurs — le MPU6050 (gyroscope) et le capteur cardiaque — puis de les envoyer via le protocole MQTT sur un réseau WiFi.
+
+Au démarrage, l'ESP32 se connecte au réseau WiFi, puis au broker MQTT. Il initialise ensuite les deux capteurs via le bus I2C. Un système de LED indique en temps réel l'état de la connexion : clignotement rapide pendant la connexion WiFi, clignotement lent si le MQTT n'est pas encore établi, et LED fixe allumée quand tout fonctionne correctement.
+
+Une fois lancé, le programme tourne en boucle et effectue deux tâches principales. D'abord, toutes les 200 ms, il lit la vitesse de rotation du MPU6050, calcule l'angle du guidon par intégration et publie la valeur (limitée entre -45° et +45°) sur le topic MQTT dédié à la direction. Un bouton physique permet à tout moment de remettre l'angle à zéro. Ensuite, toutes les 2 secondes, il récupère la fréquence cardiaque mesurée par le capteur cardiaque et la publie sur un second topic MQTT. En parallèle, trois LEDs colorées (bleue, jaune, rouge) s'allument selon la zone de fréquence cardiaque détectée, permettant un retour visuel immédiat sur l'effort du cycliste.
+
 ### Retraiter des données avant l'envoi
 Avant de publier les messages, nous sommes obligés de retraiter certaines données. Pour le capteur SPO2-BPM, il n'y a pas de traitement supplémentaire. 
 En effet, le signal BPM provenant du capteur SPO2-BPM est récupéré dans la boucle loop() avec cette ligne :
@@ -1863,32 +1885,9 @@ MAX30102._sHeartbeatSPO2.Heartbeat
 ````
 
 
-````
 On a, 60 000 ms = 1 minute
 Donc : BPM = 60 000 / période (ms)
 Grâce à ça, nous faisons la conversion fréquence → BPM. Ensuite, calculateAverageBPM() stabilise la valeur en faisant la moyenne.
-
-### Gestion des leds
-
-Node-red envoie un signal afin que le code allume des leds. Dans notre code, nous gérons cela grâce à la fonction "mqttCallback(...)" que nous pouvons retrouver ci-dessous : 
-<details>
-<summary>Afficher le code</summary>
-
-<pre style="max-height:200px; overflow:auto;">
-<code>
-void mqttCallback(char *topic, byte *payload, unsigned int length)
-{
-  
-  
-}
-
-</code>
-</pre>
-
-</details></code>
-
-.....................
-
 
 ## Ouverture
 
@@ -1899,6 +1898,3 @@ Enfin, nous avons pensé à investir dans des meilleurs composants et du matéri
 ## Critiques
 
 Les capteurs ne nous délivraient pas des données très cohérentes. De plus, une meilleure organisation pour la réalisation du rapport final...
-
-
-
