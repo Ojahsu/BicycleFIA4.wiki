@@ -1790,11 +1790,11 @@ Ensuite, nous avons importé le flux Node-RED fourni.
 </details>
 
 
-Ensuite, dans la fenêtre Node-RED, en haut à droite, nous sélectionons le menu, puis allons dans Importer > presse-papiers.
+Dans la fenêtre Node-RED, en haut à droite, nous sélectionons le menu, puis allons dans Importer > presse-papiers.
 
 <img width="523" height="291" alt="image" src="https://github.com/user-attachments/assets/24d7d0ab-5032-4442-a20b-9f5955b345d9" />
 
-Ensuite, nous collons le code fourni et cliquons sur Importer.
+Nous collons le code fourni et cliquons sur Importer.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/9203fa06-8302-4a43-8ab1-414e1ba99906" alt="Image centrée">
@@ -1803,18 +1803,30 @@ Ensuite, nous collons le code fourni et cliquons sur Importer.
 Les nœuds suivants se chargent :
 
 <p align="center">
-  <img src="......................" alt="Image centrée">
+<img width="1736" height="957" alt="Capture d&#39;écran 2026-04-25 100454" src="https://github.com/user-attachments/assets/a922df8f-9af1-48a0-b5e4-704ebe2485fb" />
+<img width="1739" height="968" alt="Capture d&#39;écran 2026-04-25 100610" src="https://github.com/user-attachments/assets/7033197d-8d4c-4c0c-8af2-4d1470bd6e20" />
 </p>
 
 Après avoir effectué des modifications, nous cliquons sur le bouton Déployer pour enregistrer toutes les modifications.
 
 <img width="138" height="40" alt="image" src="https://github.com/user-attachments/assets/1ec76040-f5c7-4abe-b44f-3e49f9865466" />
-Notre application Node-RED est prête. 
-````html
-http://Your_RPi_IP_address:1880/ui
-````
 
-Dans la fenêtre qui s'ouvre, vous pouvez voir le graphe ainsi que les 2 jauges comme suit :
+Notre application Node-RED est prête. 
+
+```html
+http://Your_RPi_IP_address:1880/ui
+```
+Dans la fenêtre qui s'ouvre, vous pouvez voir le message d'accueil qui vous demande de scanner le une carte grâce au capteur RFID
+<img width="703" height="891" alt="Capture d&#39;écran 2026-04-25 101839" src="https://github.com/user-attachments/assets/8f529fcc-2064-4338-9d83-758d77376581" />
+
+Puis une demande "d'inscription"
+
+<img width="668" height="902" alt="Capture d&#39;écran 2026-04-25 102921" src="https://github.com/user-attachments/assets/8c44d3ac-45ce-4a08-882d-6f87e6034c4b" />
+
+Vous pouvez ensuite visualiser cette interface et commencer à pédaler : 
+<img width="660" height="756" alt="Capture d&#39;écran 2026-04-25 102949" src="https://github.com/user-attachments/assets/71c3a548-44a9-4d23-a4e9-bbb7d05034f7" />
+
+NB : Le wiki ayant été fait à postériori, certaines fonctionnalités ne sont pas accéssibles sans l'interconnexion de tout l'environnement (Home trainer + BeFree + raspery + node-red + cartes Arduino)
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/a55258f2-800a-49ac-9037-e46a72ef2831" alt="Image centrée">
