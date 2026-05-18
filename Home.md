@@ -203,7 +203,11 @@ En effet, grâce aux lignes suivantes, nous pouvons récupérer un signal envoy�
 
 ### Les diverses transformations et filtres du signal
 
-Dans node-red, nous récupérons les données du capteur ......................... et du capteur SPO2-BPM. Grâce à ces données, nous pouvons faire différentes actions. 
+Dans node-red, nous récupérons les données du capteur RFID, du capteur de vitesse (via BeFree), capteur d'angle (gyroscope) et du capteur SPO2-BPM. Grâce à ces données, nous pouvons faire différentes actions. 
+Le capteur RFID permet l'inscription et la connexion pour le suivi des scores du jeu. Une série d'instruction dans node-red est nécessaire pour enregistrer la liste des users associés à leurs numéros RFID.
+Le gyroscope permet d'obtenir l'angle du guidon, et de se diriger dans le jeu.
+La vitesse étant déjà traitée par BeFree, il n'est pas nécessaire d'appliquer des filtres supplémentaires. Bien que nous restions sur un rythme relativement lent, une vitesse trop élevée rend le jeu injouable.
+
 Afin de pouvoir exploiter les données et les comparer, nous avons fait le choix de "lisser" les résultats du capteur BPM. Pour cela, nous avons fait une moyenne des 5 dernières valeurs transmises que nous stockons dans un tableau. Au fur et à mesure du temps, la moyenne se met à jour en remplaçant la dernière valeur de la moyenne par la nouvelle valeur reçue. Le tableau se met alors à jour et la nouvelle moyenne est calculée. Cette moyenne est faite dans le node-RED que pour le capteur de pouls. La fonction dans node-RED est la suivante :
 
 <details>
