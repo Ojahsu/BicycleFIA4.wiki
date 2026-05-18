@@ -125,7 +125,8 @@ Les branchements nécessaires entre le composant et l'Arduino sont les suivants 
 Les correspondances sont les suivantes :
 
 | Pin du module | Pin arduino |
-| ------------- | ----------- |D/T | SDA
+| ------------- | ----------- |
+| D/T | SDA
 | C/R | SCL
 | GRD | GND
 | VCC | 5V
