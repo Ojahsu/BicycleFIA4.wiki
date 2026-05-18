@@ -8,9 +8,17 @@ Le système fonctionne de la manière suivante : lorsqu'un utilisateur présente
 
 Nous avons également intégrons également un capteur de fréquence cardiaque qui permet de monitorer l'état physique de l'utilisateur en temps réel. Toutes ces informations sont centralisées et visualisées via une interface web développée avec Node-RED ainsi que sur l'interface du jeu directement, offrant ainsi le choix pour suivre ces informations, soir sue un tableau de bord interactif et facile à utiliser, soit sur l'interface du jeu.
 
-## Contenue des composants génériques: introduction
+##Powerpoint de présentation
 
-Dans ce TP, nous avons utilisé une RaspberryPI et plusieurs arduino. Afin de rendre ce projet plus interactif et intéressent, nous avant utilisé des brocker MQTT privé que nous avons hébergé directement sur notre Raspberry. Notre objectif était de faire que toute notre installation soir le plus autonome possible. C'est pourquoi installer Node-RED et MQTT sur la RaspberryPI était incontournable. A l'aide de Node-RED et de MQTT nous avons pu créer un dashboard qui nous permet de mieux visualiser les résultats obtenus de ces capteurs.
+[https://canva.link/hldbonxsc4ukmqm](https://canva.link/hldbonxsc4ukmqm)
+
+##Vidéo de présentation du système
+
+##Installation du système : procédure 
+
+## Contenu des composants génériques
+
+Dans ce TP, nous avons utilisé une RaspberryPI et plusieurs arduinos ainsi qu'un Home Trainer. Afin de rendre ce projet plus interactif et intéressant, nous avant utilisé des brocker MQTT privé que nous avons hébergé directement sur notre Raspberry. Notre objectif était de faire que toute notre installation soir le plus autonome possible. C'est pourquoi installer Node-RED et MQTT sur la RaspberryPI était incontournable. A l'aide de Node-RED et de MQTT nous avons pu créer un dashboard qui nous permet de mieux visualiser les résultats obtenus de ces capteurs.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/d9ee92e4-f360-41a7-9c7d-17208d40a57d"/>
