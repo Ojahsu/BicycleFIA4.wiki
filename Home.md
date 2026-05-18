@@ -2,12 +2,21 @@
 
 ## Introduction
 
+# Vers l'infini et l'au delà 
+<img alt="IMG_20260403_140231" src="https://github.com/user-attachments/assets/638bf712-aed0-4844-ae4c-c0268705779e" />
+
 Dans ce wiki, nous allons explorer la mise en œuvre d'un système de home trainer. Ce projet combine plusieurs composants électroniques pour créer une solution complète avec un gestion d'accès avec feedback visuel et sonore, un jeu qui donne un objectif pour l'utilisateur, des capteurs de santé et d'autres équipements.
 
 Le système fonctionne de la manière suivante : lorsqu'un utilisateur présente sa carte RFID au lecteur, celui-ci identifie automatiquement la carte. Si la carte est reconnue et enregistrée dans le système, une LED verte s'allume pour confirmer l'accès autorisé, accompagnée d'un signal sonore du buzzer. Dans le cas contraire, une LED rouge s'illumine pour signaler un accès refusé, et le buzzer reste silencieux. Une fois la connexion initialisé, l'utilisateur peut monter sur le vélo et commencer à pédaler afin d'utiliser le système et de jouer.
 
 Nous avons également intégré un capteur de fréquence cardiaque qui permet de monitorer l'état physique de l'utilisateur en temps réel. Toutes ces informations sont centralisées et visualisées via une interface web développée avec Node-RED ainsi que sur l'interface du jeu directement, offrant ainsi le choix pour suivre ces informations, soir sur un tableau de bord interactif et facile à utiliser, soit sur l'interface du jeu.
 La vitesse, elle, est calculée par le home-trainer et transmise via l'application associée : BeFree
+
+# Un exemple d'utilisation
+<img alt="IMG_20260403_145020" src="https://github.com/user-attachments/assets/204380cc-3f7d-477e-87b7-87a2177e1620" />
+
+# Le home-trainer
+<img alt="IMG_20260402_104454" src="https://github.com/user-attachments/assets/14d05064-d4a8-4038-8f31-70020bb645d8" />
 
 ## Powerpoint de présentation
 
@@ -1794,13 +1803,13 @@ Nous collons le code fourni et cliquons sur Importer.
 Les nœuds suivants se chargent :
 
 <p align="center">
-<img width="1736" height="957" alt="Capture d&#39;écran 2026-04-25 100454" src="https://github.com/user-attachments/assets/a922df8f-9af1-48a0-b5e4-704ebe2485fb" />
-<img width="1739" height="968" alt="Capture d&#39;écran 2026-04-25 100610" src="https://github.com/user-attachments/assets/7033197d-8d4c-4c0c-8af2-4d1470bd6e20" />
+<img alt="Capture d&#39;écran 2026-04-25 100454" src="https://github.com/user-attachments/assets/a922df8f-9af1-48a0-b5e4-704ebe2485fb" />
+<img alt="Capture d&#39;écran 2026-04-25 100610" src="https://github.com/user-attachments/assets/7033197d-8d4c-4c0c-8af2-4d1470bd6e20" />
 </p>
 
 Après avoir effectué des modifications, nous cliquons sur le bouton Déployer pour enregistrer toutes les modifications.
 
-<img width="138" height="40" alt="image" src="https://github.com/user-attachments/assets/1ec76040-f5c7-4abe-b44f-3e49f9865466" />
+<img alt="image" src="https://github.com/user-attachments/assets/1ec76040-f5c7-4abe-b44f-3e49f9865466" />
 
 Notre application Node-RED est prête. 
 
