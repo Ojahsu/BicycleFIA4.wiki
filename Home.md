@@ -1828,6 +1828,8 @@ Vous pouvez ensuite visualiser cette interface et commencer à pédaler :
 
 NB : Le wiki ayant été fait à postériori, certaines fonctionnalités ne sont pas accéssibles sans l'interconnexion de tout l'environnement (Home trainer + BeFree + raspery + node-red + cartes Arduino)
 
+Voici un exemple d'une ancienne interface AVEC le graphique : 
+
 <p align="center">
   <img src="https://github.com/user-attachments/assets/a55258f2-800a-49ac-9037-e46a72ef2831" alt="Image centrée">
 </p>
