@@ -16,6 +16,23 @@ Nous avons également intégrons également un capteur de fréquence cardiaque q
 
 ## Installation du système : procédure 
 
+Il vous faut : 
+* Un home trainer 
+* Un vélo 
+* Deux PC (NODE-RED + BEFREE vs JEU)
+* Deux Arduinos (RFID vs SPO2)
+* Un raspery PI
+
+Une fois que tout est paramétré, 
+Lancez le Raspery PI qui héberge l'application NODE-RED.
+Branchez le home-trainer, et connectez vous-y en blueteooth via l'application BEFREE sur un PC. 
+Sur ce même PC, connectez vous au Dashboard 2.0 afin d'avoir l'interface de connexion NODE-RED
+Sur le second PC, affichez le jeu vidéal et branchez l'arduino avec le capteur RFID.
+Mettez l'autre Arduino sur le vélo (celui avec le SPO2) et branchez-le sur une prise secteur. 
+
+Une fois la mise en place faite, vous pouvez scanner n'importe quel carte ou puce RFID, vous inscrire sur l'application et commencer à pédaler.
+
+
 ## Contenu des composants génériques
 
 Dans ce TP, nous avons utilisé une RaspberryPI et plusieurs arduinos ainsi qu'un Home Trainer. Afin de rendre ce projet plus interactif et intéressant, nous avant utilisé des brocker MQTT privé que nous avons hébergé directement sur notre Raspberry. Notre objectif était de faire que toute notre installation soir le plus autonome possible. C'est pourquoi installer Node-RED et MQTT sur la RaspberryPI était incontournable. A l'aide de Node-RED et de MQTT nous avons pu créer un dashboard qui nous permet de mieux visualiser les résultats obtenus de ces capteurs.
