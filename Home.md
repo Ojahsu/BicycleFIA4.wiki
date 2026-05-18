@@ -19,6 +19,7 @@ La vitesse, elle, est calculée par le home-trainer et transmise via l'applicati
 <p align="center">
 <img width="40%" alt="IMG_20260402_104454" src="https://github.com/user-attachments/assets/14d05064-d4a8-4038-8f31-70020bb645d8" />
 </p>
+
 ## Powerpoint de présentation
 
 [https://canva.link/hldbonxsc4ukmqm](https://canva.link/hldbonxsc4ukmqm)
